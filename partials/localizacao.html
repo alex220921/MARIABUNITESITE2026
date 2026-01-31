@@ -1,0 +1,39 @@
+<section id="localizacao" class="px-6 md:px-8 lg:px-12 py-16 md:py-24 bg-black/20">
+  <div class="max-w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+    <div class="h-64 bg-card rounded-lg overflow-hidden map-wrap">
+      <!-- Google Maps embed centered on the full address with pin (public embed using query) -->
+      <iframe title="Mapa - Maria Bunita Unhas Recife" id="gmaps-iframe" class="w-full h-full border-0" loading="lazy"
+        src="https://maps.google.com/maps?q=Maria%20Bunita%20Unhas%20Recife%20Rua%20Jean%20Emile%20Favre%20116%20G%20Ipsep%20Recife%20PE%2051190-450&z=17&output=embed"></iframe>
+    </div>
+
+    <div>
+      <h3 class="font-playfair text-2xl">Localização</h3>
+      <p class="mt-2 text-white/80">Maria Bunita Unhas Recife<br>Rua Jean Emile Favre, 116 G – Ipsep<br>Recife – PE – CEP 51190-450</p>
+
+      <div class="mt-6 grid grid-cols-1 gap-3 text-white/80">
+        <div>
+          <strong>Horários de Funcionamento</strong>
+          <div class="mt-2 text-sm">
+            <div>Segunda a Sexta: 09:00 - 18:00</div>
+            <div>Sábado: 09:00 - 14:00</div>
+            <div>Domingo: Fechado</div>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <strong>Contato</strong>
+          <div class="mt-2 text-sm">
+            <div>WhatsApp: <a class="text-primary" href="https://wa.me/5581996431021" target="_blank">+55 81 99643-1021</a></div>
+            <div>Telefone: (81) 99643-1021</div>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <button id="btn-directions" class="inline-flex items-center gap-3 px-4 py-3 bg-primary text-white rounded-lg shadow-md hover:shadow-lg hover:opacity-95 transition transform hover:-translate-y-0.5">
+            Como chegar
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
